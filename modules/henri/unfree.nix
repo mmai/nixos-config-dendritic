@@ -14,6 +14,8 @@ let
     "steam-unwrapped" # steam-run, used by rocksmith's patch-rocksmith activation script
     "win-sdk" # rs-asio, built with the Windows SDK via clang-cl
     "xwin-fetch-msvc" # win-sdk dependency
+    "acli" # Atlassian client dependency
+    "acli-unwrapped" # acli Atlassian client dependency
   ];
 in
 {

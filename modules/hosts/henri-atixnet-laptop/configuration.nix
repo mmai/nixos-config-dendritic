@@ -58,6 +58,8 @@ let
     "nvidia-settings"
     "teamviewer"
     "hyperspeedcube"
+    "acli" # Atlassian client dependency
+    "acli-unwrapped" # acli Atlassian client dependency
   ];
 
   custompkgs = { pkgs, ... }: {

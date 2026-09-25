@@ -50,6 +50,8 @@ let
     "hyperspeedcube"
     "win-sdk" # rs-asio (rocksmith), built with the Windows SDK via clang-cl
     "xwin-fetch-msvc" # win-sdk dependency
+    "acli" # Atlassian client dependency
+    "acli-unwrapped" # acli Atlassian client dependency
   ];
 
   home_network = {

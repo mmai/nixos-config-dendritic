@@ -72,6 +72,9 @@ let
           #   composer global require drupal/coder # installs phpcs as well
           #   composer global require dealerdirect/phpcodesniffer-composer-installer
 
+          # Jira client
+          acli
+
           # Haskell
           # cabal-install
           # cabal2nix
