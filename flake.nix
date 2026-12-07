@@ -25,6 +25,7 @@
     home-manager.url = "github:nix-community/home-manager/release-26.11";
     sops-nix.url = "github:Mic92/sops-nix";
     trictrac.url = "github:mmai/trictrac";
+    webtarot.url = "github:mmai/webtarot";
     nixos-rocksmith = {
       # "release" branch: PipeASIO-based patch (programs.steam.rocksmithPatch),
       # cf. https://codeberg.org/nizo/linux-rocksmith/src/branch/main/guides/setup/nixos.md

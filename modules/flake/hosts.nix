@@ -12,7 +12,7 @@ let
         {
           networking.hostName = lib.mkDefault name;
           nixpkgs.hostPlatform = lib.mkDefault system;
-          system.stateVersion = "25.11";
+          system.stateVersion = lib.mkDefault "25.11";
         }
       ];
     };
@@ -23,5 +23,6 @@ in
     henri-atixnet-laptop = mkNixos "x86_64-linux" "henri-atixnet-laptop";
     activitypub = mkNixos "x86_64-linux" "activitypub";
     raspberry = mkNixos "aarch64-linux" "raspberry";
+    rhumbs = mkNixos "x86_64-linux" "rhumbs";
   };
 }

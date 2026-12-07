@@ -11,6 +11,15 @@ raspberry:
   just raspberry-fetch
   nixos-rebuild switch --flake .#raspberry --target-host rasp.rhumbs.fr --sudo
 
+[group('deploy')]
+rhumbs:
+  nixos-rebuild switch --flake path:.#rhumbs --target-host root@rhumbs.fr
+
+# fetch the server data dumps (made by `dumpData.sh` on the server)
+rhumbs-datafetch:
+  ssh rhumbs.fr dumpData.sh
+  rsync -azv rhumbs.fr:/home/henri/dumps/ ~/travaux/serveurs/perso/rhumbs.fr/data_remote/dumps/
+
 music_server := 'root@raspberry'
 music_local_path := '/mnt/diskstation/music/_sorted/'
 music_exclude_file := '/mnt/diskstation/music/_sorted/exclude.txt'
