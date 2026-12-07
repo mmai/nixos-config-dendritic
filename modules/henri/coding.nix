@@ -34,7 +34,7 @@ let
         with pkgs; [
           qemu # virtualisation
 
-          # vscode # for liveshare
+          vscode
 
           # jdk17 # pour lancer les applis java (sonarqube nécessite 17 et pas supérieur)
           # sonar-scanner-cli # client pour lancer une analyse Sonarqube 
@@ -74,6 +74,8 @@ let
 
           # Jira client
           acli
+          # Gitlab client
+          glab
 
           # Haskell
           # cabal-install

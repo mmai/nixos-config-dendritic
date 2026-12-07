@@ -52,6 +52,7 @@ let
     "xwin-fetch-msvc" # win-sdk dependency
     "acli" # Atlassian client dependency
     "acli-unwrapped" # acli Atlassian client dependency
+    "vscode"
   ];
 
   home_network = {
