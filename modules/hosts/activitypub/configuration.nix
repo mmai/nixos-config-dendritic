@@ -9,6 +9,7 @@ let
   secrets = import ./_secrets.nix;
   flake.modules.nixos.activitypub.imports =
     (with inputs.self.modules.nixos; [
+      bootable-grub
       hetzner-boot
       optimize-space
       server-ssh

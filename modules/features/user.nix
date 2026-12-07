@@ -7,7 +7,7 @@ let
   ];
 
   home.home-manager.users.henri.imports = [
-    inputs.self.homeModules.henri
+    inputs.self.modules.homeManager.henri
   ];
 
   linuxUser = { pkgs, ... }: {

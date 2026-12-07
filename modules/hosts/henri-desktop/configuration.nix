@@ -14,6 +14,7 @@ let
       { nixpkgs.config.microsoftVisualStudioLicenseAccepted = true; }
     ] ++ (with inputs.self.modules.nixos; [
       # with inputs.self.modules.nixos; [
+      bootable
       kvm-intel
       devices
       nvidia580

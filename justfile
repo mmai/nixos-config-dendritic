@@ -1,7 +1,7 @@
 update:
   nix flake update
 rebuild:
-  sudo nix run path:.#os-rebuild -- $(hostname) switch
+  sudo nixos-rebuild switch --flake path:.#$(hostname)
 [group('deploy')]
 raspberry-fetch:
   ssh rasp.rhumbs.fr "systemctl show trictrac-server -p ExecStart -p ExecStartPre --value" | grep -oP '/nix/store/[a-z0-9]{32}-[^ /\"]+' | sort -u | xargs -I{} nix copy --from ssh://rasp.rhumbs.fr:2822 --no-check-sigs {}
@@ -24,4 +24,4 @@ activitypub_os_path := '/etc/nixos-dendritic'
 [group('deploy')]
 activitypub-deploy:
 	rsync -azv ./ {{activitypub_server}}:{{activitypub_os_path}}
-	ssh {{activitypub_server}} -t "nix run path:{{activitypub_os_path}}#os-rebuild -- activitypub switch"
+	ssh {{activitypub_server}} -t "nixos-rebuild switch --flake path:{{activitypub_os_path}}#activitypub"

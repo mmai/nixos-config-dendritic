@@ -9,7 +9,7 @@ let
 
   linux =
     { lib, pkgs, ... }:
-    lib.mkIf (pkgs.stdenvNoCC.isLinux) {
+    lib.mkIf (pkgs.stdenvNoCC.hostPlatform.isLinux) {
 
       home.packages = [
         # ---- nix related ----------------

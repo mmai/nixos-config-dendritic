@@ -9,6 +9,7 @@ let
   sshPort = 2822;
   flake.modules.nixos.raspberry.imports =
     [ inputs.sops-nix.nixosModules.sops ] ++ (with inputs.self.modules.nixos; [
+      bootable-extlinux
       sops-secrets
       optimize-space
       server-ssh

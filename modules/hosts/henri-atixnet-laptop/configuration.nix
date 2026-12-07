@@ -9,6 +9,7 @@
 { inputs, pkgs, ... }:
 let
   flake.modules.nixos.henri-atixnet-laptop.imports = with inputs.self.modules.nixos; [
+    bootable
     kvm-intel
     devices
     henri-atixnet-laptop-unfree
