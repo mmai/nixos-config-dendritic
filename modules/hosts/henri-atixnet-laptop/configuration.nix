@@ -60,6 +60,7 @@ let
     "hyperspeedcube"
     "acli" # Atlassian client dependency
     "acli-unwrapped" # acli Atlassian client dependency
+    "vscode"
   ];
 
   custompkgs = { pkgs, ... }: {

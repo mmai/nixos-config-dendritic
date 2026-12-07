@@ -9,6 +9,7 @@ let
   unfree = inputs.self.lib.unfree-module [
     "obsidian"
     "discord"
+    "discord-unwrapped"
     "zoom"
     "slack"
     "steam-unwrapped" # steam-run, used by rocksmith's patch-rocksmith activation script

@@ -26,7 +26,7 @@
       url = "github:numtide/devshell";
     };
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
     };
     import-tree = {
       # ok : ?rev=6ebb8cb87987b20264c09296166543fd3761d274
@@ -34,8 +34,7 @@
     };
     nixpkgs = {
       # url = "github:nixos/nixpkgs/nixpkgs-unstable";
-      # url = "github:nixos/nixpkgs/nixos-25.11";
-      url = "github:nixos/nixpkgs/nixos-26.05";
+      url = "github:nixos/nixpkgs/nixos-26.11";
     };
     nixpkgs-lib = {
       follows = "nixpkgs";
